@@ -19,6 +19,7 @@ class Antrian extends CI_Model
         $this->db->or_where('nik', $nik);
         $this->db->where('id_poli', $kodepoli);
         $this->db->where('tgl_periksa', $tgl_periksa);
+        $this->db->where('status != 100 OR status != 99' );
         $this->db->from('tbl_antrian');
         $query = $this->db->get();
         return $query->result();
@@ -30,6 +31,7 @@ class Antrian extends CI_Model
         $this->db->or_where('nik', $nik);
         $this->db->where('id_poli', $kodepoli);
         $this->db->where('no_referensi', $noreferensi);
+        $this->db->where('status != 100 OR status != 99');
         $this->db->from('tbl_antrian');
         $query = $this->db->get();
         return $query->result();
@@ -111,7 +113,7 @@ class Antrian extends CI_Model
         return $query->result();
     }
 
-    public function get_dilayani($kodepoli, $tanggalperiksa, $layan = '2')
+    public function get_dilayani($kodepoli, $tanggalperiksa, $layan = '3')
     {
         $this->db->select('count(*) as jml');
         $this->db->where('id_poli', $kodepoli);
@@ -143,4 +145,17 @@ class Antrian extends CI_Model
         $query = $this->db->get();
         return $query->result();
     }
+
+    public function get_pasien($norm)
+    {
+        $this->db->select('*');
+        $this->db->where('norekamedis', $kodepoli);
+        $this->db->from('tbl_pasien');
+        $query = $this->db->get();
+        return $query->result();
+    }
+
+    public function cek_dokter($){}
+
+
 }
