@@ -607,7 +607,7 @@ class AntriV2 extends REST_Controller
         }
     }
 
-    public function test_bpjs(){
+    public function test_bpjs_get(){
         $config = array(
             "cons_id" => $this->config->item('cons_id'),
             "secret_key" => $this->config->item('secret_key'),
