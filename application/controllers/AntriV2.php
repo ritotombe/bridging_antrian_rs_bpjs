@@ -3,9 +3,12 @@ defined('BASEPATH') or exit('No direct script access allowed');
 require APPPATH . 'third_party/REST_Controller.php';
 require APPPATH . 'third_party/Format.php';
 
+
+
 date_default_timezone_set("Asia/Makassar");
 
 use Restserver\Libraries\REST_Controller;
+use Referensi;
 
 class AntriV2 extends REST_Controller
 {
@@ -601,6 +604,21 @@ class AntriV2 extends REST_Controller
             // Send the unathorized access message
             $this->gagal();
         }
+    }
+
+    public function test_bpjs(){
+        $config = array(
+            "cons_id" => $this->config->item('cons_id'),
+            "secret_key" => $this->config->item('secret_key'),
+            "user_key" => $this->config->item('user_key'),
+            "base_url" => $this->config->item('base_url'),
+            "kode_ppk" => $this->config->item('kode_ppk'),
+            "nama_ppk" => $this->config->item('nama_ppk'),
+            "service_name" => $this->config->item('service_name'),
+        );
+        ref = Referensi::getInstance($config);
+
+        echo ref->get_poli();
     }
 }
 
