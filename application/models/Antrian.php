@@ -155,7 +155,7 @@ class Antrian extends CI_Model
         return $query->result();
     }
 
-    public function cek_dokter($){}
+    //public function cek_dokter($){}
 
 
 }
