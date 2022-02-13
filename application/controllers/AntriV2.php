@@ -615,11 +615,11 @@ class AntriV2 extends REST_Controller
             "base_url" => $this->config->item('base_url'),
             "kode_ppk" => $this->config->item('kode_ppk'),
             "nama_ppk" => $this->config->item('nama_ppk'),
-            "service_name" => $this->config->item('service_name'),
+            "service_name" => $this->config->item('service_name')
         );
-        ref = Referensi::getInstance($config);
+        $ref = Referensi::getInstance($config);
 
-        echo ref->get_poli();
+        echo $ref->get_poli();
     }
 }
 
