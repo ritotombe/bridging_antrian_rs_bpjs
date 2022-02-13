@@ -8,7 +8,8 @@ require APPPATH . 'third_party/Format.php';
 date_default_timezone_set("Asia/Makassar");
 
 use Restserver\Libraries\REST_Controller;
-use Referensi;
+ 
+include 'Referensi.php';
 
 class AntriV2 extends REST_Controller
 {
@@ -96,7 +97,7 @@ class AntriV2 extends REST_Controller
         $headers = $this->input->request_headers();
         // Extract the token
         $header_token = $headers['x-token'];
-        $user = $headers['x-username']
+        $user = $headers['x-username'];
         /* parameter dikirim post */
         $nomorkartu = $this->post('nomorkartu');
         $nik = $this->post('nik');
