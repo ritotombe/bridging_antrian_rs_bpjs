@@ -258,7 +258,7 @@ class AntriV2 extends REST_Controller
                         'sisakuotanonjkn' => 100,
                         'kuotajkn' => 100,
                         'kuotanonjkn' => 100,
-                        'keterangan' => 'Harap datang 60 menit lebih awal guna pencatatan administrasi'
+                        'keterangan' => 'Harap datang 60 menit lebih awal guna pencatatan administrasi',
                         //TODO
                         'namadokter' => 'Harap datang 60 menit lebih awal guna pencatatan administrasi'
 
