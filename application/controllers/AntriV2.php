@@ -286,7 +286,7 @@ class AntriV2 extends REST_Controller
 
         // Extract the token
         $header_token = $headers['x-token'];
-        $user = $headers['x-username']
+        $user = $headers['x-username'];
 
         /* parameter dikirim post */
         $kodepoli = $this->post('kodepoli');
@@ -363,7 +363,7 @@ class AntriV2 extends REST_Controller
                         'namapoli' => $poli[0]->nama_poliklinik,
 
                         //TODO
-                        'namadokter' => ,
+                        'namadokter' => $belum_dilayani,
                     
                         'totalantrean' => int($sudah_dilayani) + int($belum_dilayani),
                         'sisaantrean' => $belum_dilayani,    
