@@ -110,8 +110,8 @@ class AntriV2 extends REST_Controller
         #$polieksekutif = $this->post('polieksekutif');
         $jeniskunjungan = $this->post('jeniskunjungan');
         $kodedokter = $this->post('kodedokter');
-        $jampraktek = $this->post('jampraktek')
-        $norm = $this->post('norm')
+        $jampraktek = $this->post('jampraktek');
+        $norm = $this->post('norm'); 
 
 
 
