@@ -29,8 +29,38 @@ class Referensi extends BpjsService
     {
         $response = $this->get("ref/poli");
 
-        return $response;
+        return $response->response;
     }
+
+    public function get_dokter()
+    {
+        $response = $this->get("ref/dokter");
+
+        return $response->response;
+    }
+
+    public function get_jadwal_dokter($kodepoli, $tanggal)
+    {
+        $response = $this->get("jadwaldokter/kodepoli/$kodepoli/tanggal/$tanggal");
+
+        return $response->response;
+    }
+
+    public function update_jadwal_dokter($load){}
+
+    public function tambah_antrean($load){}
+
+    public function update_waktu_antrean($load){}
+
+    public function update_waktu_antrean($load){}
+
+    public function batal_antrean($load){}
+
+    public function list_waktu_task_id($load){}
+
+    public function dashboard_per_tanggal($load){}
+
+    public function dashboard_per_bulan($load){}
 
 }
 
