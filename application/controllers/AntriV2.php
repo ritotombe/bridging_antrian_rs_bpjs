@@ -619,7 +619,7 @@ class AntriV2 extends REST_Controller
         );
         $ref = Referensi::getInstance($config);
 
-        print_r($ref->get_dokter()->response);
+        print_r($ref->get_dokter());
     }
 }
 
