@@ -52,8 +52,6 @@ class Referensi extends BpjsService
 
     public function update_waktu_antrean($load){}
 
-    public function update_waktu_antrean($load){}
-
     public function batal_antrean($load){}
 
     public function list_waktu_task_id($load){}
